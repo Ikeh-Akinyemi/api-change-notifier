@@ -46,6 +46,7 @@ export const apiChangeNotifier = schemaTask({
         "event.action": "closed",
         "event.repository.full_name": repo,
         "event.pull_request.head.ref": branch,
+        "event.pull_request.head.repo.full_name": repo,
       },
       timeout: config.approvalTimeout,
       idempotencyKey: "docs-pr-closed",
